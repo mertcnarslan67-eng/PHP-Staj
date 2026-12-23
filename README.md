@@ -16,6 +16,7 @@ Bu projede PHP kullanarak ürün kataloğu oluşturdum.
 - `echo` ile ekrana veri yazdırmayı öğrendim.
 - `print_r()` ile dizinin içeriğini görüntülemeyi öğrendim.
 
+
  3.gün ### Proje İçeriği
 Ürünlerin adı, markası, fiyatı, stok miktarı ve renkleri tutulmaktadır. Ayrıca ürün ekleme ve ürün bilgilerini ekrana yazdırma işlemleri yapılmaktadır.
 
@@ -36,6 +37,7 @@ Kullanıcı, yazdığı metin üzerinde farklı harf düzenleme işlemleri yapab
 
 ### Öğrendiklerim
 Bu projede PHP fonksiyonlarını, if-elseif koşullarını, POST ile form verisi almayı ve kullanıcıdan alınan metinleri düzenlemeyi öğrendim.
+
 
 
 4. gün # PHP 10x10 Çarpım Tablosu
@@ -68,7 +70,8 @@ Bu projede iç içe for döngülerini, if-elseif-else koşullarını, matematiks
 
 
 
-Gün 5
+
+--Gün 5
 
 ## Konular
 - if / elseif / else
@@ -85,7 +88,24 @@ Gün 5
 PHP'de koşul ve döngü yapılarını öğrenmek.
 
 
+# Gün 6  PHP İletişim Formu
 
+Bu projede PHP kullanarak POST yöntemiyle çalışan basit bir iletişim formu oluşturdum.
+
+### Kullanılan Teknolojiler
+- PHP
+- HTML
+
+### Kullanılan Konular
+- POST yöntemi
+- `$_POST`
+- `isset()`
+- Değişkenler
+- `echo`
+- `htmlspecialchars()`
+
+### Projenin Amacı
+Kullanıcıdan isim, e-posta ve mesaj bilgilerini alarak PHP ile ekrana yazdırmak.
 
 
 
