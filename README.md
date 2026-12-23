@@ -64,4 +64,31 @@ Tablodaki sayılar iç içe `for` döngüleri kullanılarak otomatik şekilde he
 - `background-color` – Özel hücreleri açık mavi renkle gösterir.
 
 ### Öğrendiklerim
-Bu projede iç içe for döngülerini, if-elseif-else koşullarını, matematiksel işlemleri ve PHP ile HTML kodlarını birlikte kullanmayı öğrendim.
+Bu projede iç içe for döngülerini, if-elseif-else koşullarını, matematiksel işlemleri ve PHP ile HTML kodlarını birlikte kullanmayı öğrendim
+
+
+
+Gün 5
+
+## Konular
+- if / elseif / else
+- while ve do-while
+- foreach döngüsü
+
+## Yapılan Çalışmalar
+- Ürün stok durumu kontrol edildi.
+- Öğrenci not durumları listelendi.
+- PHP ile HTML tabloları oluşturuldu.
+- Koşul yapıları kullanıldı.
+
+## Amaç
+PHP'de koşul ve döngü yapılarını öğrenmek.
+
+
+
+
+
+
+
+
+
