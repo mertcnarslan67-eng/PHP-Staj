@@ -36,3 +36,32 @@ Kullanıcı, yazdığı metin üzerinde farklı harf düzenleme işlemleri yapab
 
 ### Öğrendiklerim
 Bu projede PHP fonksiyonlarını, if-elseif koşullarını, POST ile form verisi almayı ve kullanıcıdan alınan metinleri düzenlemeyi öğrendim.
+
+
+4. gün # PHP 10x10 Çarpım Tablosu
+
+Bu projede PHP ve HTML kullanarak 10x10 çarpım tablosu oluşturdum.
+
+Tablodaki sayılar iç içe `for` döngüleri kullanılarak otomatik şekilde hesaplanıp ekrana yazdırılır.
+
+### Kullanılan Teknolojiler
+- PHP
+- HTML
+- CSS
+
+### Kullanılan PHP Yapıları ve Özellikler
+- `for` – Satır ve sütunları oluşturmak için kullanılır.
+- İç içe döngüler – 10x10 tablo oluşturmayı sağlar.
+- `if` – Satır ve sütun numaralarının eşit olup olmadığını kontrol eder.
+- `elseif` – İlk satır veya ilk sütunda olup olmadığını kontrol eder.
+- `else` – Diğer hücreleri oluşturur.
+- `echo` – HTML kodlarını ve hesaplanan sonuçları ekrana yazdırır.
+
+### CSS Özellikleri
+- `border-collapse` – Tablo kenarlıklarını birleştirir.
+- `padding` – Hücrelerin iç boşluğunu ayarlar.
+- `text-align` – Yazıları ortalar.
+- `background-color` – Özel hücreleri açık mavi renkle gösterir.
+
+### Öğrendiklerim
+Bu projede iç içe for döngülerini, if-elseif-else koşullarını, matematiksel işlemleri ve PHP ile HTML kodlarını birlikte kullanmayı öğrendim.
