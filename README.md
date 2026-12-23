@@ -110,5 +110,27 @@ Kullanıcıdan isim, e-posta ve mesaj bilgilerini alarak PHP ile ekrana yazdırm
 
 
 
+Gün 7 # PHP Ürün Tablosu
+
+Bu projede PHP kullanılarak ürün bilgileri bir tablo halinde ekrana yazdırılmıştır.
+
+## Kullanılan Konular
+- Fonksiyonlar
+- `explode()` kullanımı
+- `foreach` döngüsü
+- `return` komutu
+- `htmlspecialchars()` kullanımı
+- HTML tablo oluşturma
+
+## Yapılan İşlemler
+- Ürün bilgileri dizide tutuldu.
+- `explode()` ile ürün bilgileri virgüllerden ayrıldı.
+- Fonksiyonlar ile işlemler gerçekleştirildi.
+- `foreach` ile ürünler tabloya aktarıldı.
+
+## Amaç
+PHP'de fonksiyonları, dizileri ve explode kullanımını öğrenmek.
+
+
 
 
